@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wszystkiego Najlepszego!</title>
+    <style>
+        :root {
+            --primary-color: #ff3e81; /* Neonowy akcent */
+            --bg-dark: #0f0f0f;
+            --glass: rgba(255, 255, 255, 0.05);
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background: radial-gradient(circle at top, #2c0e1a 0%, #0f0f0f 100%);
+            color: #fff;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 500px;
+            padding: 40px 0;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: clamp(2rem, 8vw, 3rem);
+            background: linear-gradient(45deg, #fff, var(--primary-color));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 20px;
+            line-height: 1.1;
+        }
+
+        h2 {
+            font-size: 1.1rem;
+            font-weight: 300;
+            font-style: italic;
+            line-height: 1.6;
+            color: #ccc;
+            background: var(--glass);
+            padding: 20px;
+            border-radius: 15px;
+            border: 1px solid rgba(255,255,255,0.1);
+            margin-bottom: 40px;
+        }
+
+        .section-title {
+            font-size: 1.5rem;
+            margin-top: 50px;
+            color: var(--primary-color);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .card {
+            background: var(--glass);
+            border-radius: 20px;
+            overflow: hidden;
+            border: 1px solid rgba(255,255,255,0.1);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+            margin: 20px 0 40px;
+            backdrop-filter: blur(10px);
+        }
+
+        video {
+            width: 100%;
+            display: block;
+        }
+
+        .friend-box {
+            margin-bottom: 50px;
+        }
+
+        .friend-name {
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+            font-weight: bold;
+            color: #fff;
+        }
+
+        img {
+            width: 100%;
+            max-width: 100%;
+            height: auto;
+            border-radius: 15px;
+            display: block;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.4);
+            transition: transform 0.3s ease;
+        }
+
+        img:active {
+            transform: scale(0.98);
+        }
+
+        p {
+            color: #aaa;
+            font-size: 0.9rem;
+            margin-top: 10px;
+        }
+
+        /* Animacja wejścia */
+        .fade-in {
+            animation: fadeIn 1.2s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container fade-in">
+        <h1>Wszystkiego Najlepszego Sebastian!</h1>
+        
+        <h2>"Zdrowia, kasy i mniej pedaliady na co dzień! Sto lat dla największej cioty w ekipie. Nie zmieniaj się!"</h2>
+
+        <div class="section-title">Wiadomość od Torresa</div>
+        <div class="card">
+            <video controls playsinline poster="./att.42hHgTptkQ2etezA2-VKNGSybmO4GuVa4EZqtl1sEko.JPG">
+                <source src="./AQMre-zkYkhSJ5Z-A2uf-L8BjDeLbVt5QN4YyuCX6RhrPrckXniaDijshSdgMwn7whYJF_YRElcl4SRw3LuvOw65zQSru5IGvaRVha-nNw.mp4" type="video/mp4">
+                Twoja przeglądarka nie obsługuje wideo.
+            </video>
+        </div>
+
+        <div class="section-title">Koty</div>
+
+        <div class="friend-box">
+            <div class="friend-name">Pozdro od Dawida</div>
+            <img src="./IMG_3255.jpeg" alt="Dawid">
+        </div>
+
+        <div class="friend-box">
+            <div class="friend-name">Pozdro od Jakuba</div>
+            <img src="./IMG_0227.JPG" alt="Jakub">
+        </div>
+
+        <div class="friend-box">
+            <div class="friend-name">Pozdro od Adriana</div>
+            <img src="./IMG_2710.JPG" alt="Adrian">
+        </div>
+
+        <p style="margin-top: 50px; opacity: 0.5;">© 2026 Pedalski Urodziny</p>
+    </div>
+
+</body>
+</html>
